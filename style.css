@@ -1,0 +1,148 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.banner {
+  margin-bottom: -4px;
+}
+
+.banner {
+  position: relative;
+  margin-bottom: -4px;
+}
+
+.banner-img {
+  width: 100%;
+  display: block;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  z-index: 10;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-control-prev {
+  left: 10px;
+}
+
+.carousel-control-next {
+  right: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  font-size: 24px;
+  line-height: 0;
+  color: white;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #f29d13;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  width: 100%;
+  border-top: 1px solid #d88f1a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+li {
+  padding: 0.7rem 1rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  background: transparent;
+}
+
+li:hover {
+  background-color: #000;
+  color: #f29d13;
+  transition: all 0.5s ease-in-out;
+}
+
+
+.search-wrap {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.0));
+  padding: 18px 16px 26px;
+}
+
+.search {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  height: 54px;
+  border: 2px solid #f29d13;
+  border-radius: 9999px;
+  background: #ffffff;
+  padding: 0 72px 0 20px;
+  font-size: 14px;
+  color: #222;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #f29d13;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.search-btn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #f29d13;
+  background: #f29d13;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.search-btn .arrow {
+  font-size: 18px;
+  line-height: 0;
+}
+
+.search-btn:hover {
+  filter: brightness(0.95);
+}
